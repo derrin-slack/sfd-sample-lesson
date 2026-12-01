@@ -1,0 +1,47 @@
+/* SFD brand polish for the Rise web export (Sol's Dec 1 notes).
+   Re-add <link rel="stylesheet" href="brand/sfd-brand.css"> to index.html after every Rise re-export. */
+@font-face{font-family:"SFD Power Grotesk";src:url("PowerGroteskBold.woff") format("woff");font-weight:100 900;font-display:swap}
+@font-face{font-family:"SFD Gilmer";src:url("GilmerMedium.woff") format("woff");font-weight:100 600;font-display:swap}
+@font-face{font-family:"SFD Gilmer";src:url("GilmerBold.woff") format("woff");font-weight:700 900;font-display:swap}
+
+/* 1. Main title: pink-to-orange gradient */
+.cover__header-content-title,.cover__header-content-title *{
+  font-family:"SFD Power Grotesk",sans-serif!important;font-weight:700!important;
+  background:linear-gradient(90deg,#DA328A 0%,#FF5700 100%);-webkit-background-clip:text;background-clip:text;
+  color:transparent!important;-webkit-text-fill-color:transparent}
+
+/* 2. Every title in Power Grotesk, including block titles Rise sets in the body font */
+.lesson-header__title,.lesson-header__title *,
+.nav-sidebar-header__title,.nav-sidebar-header__title *,
+.block-text__heading,.block-text__heading *,
+.block-process-card__title,.block-process-card__title *,
+.timeline-card__title,.timeline-card__title *,
+.blocks-accordion__title,.blocks-accordion__title *,
+.block-text h1,.block-text h2,.block-text h3,.block-text h4,
+.block-impact h1,.block-impact h2,.block-impact h3{
+  font-family:"SFD Power Grotesk",sans-serif!important;font-weight:700!important}
+
+/* 3 and 5. Interface text (lesson names, buttons, labels) in Gilmer instead of Lato */
+.overview-list-item__title,.nav-sidebar__outline-item__link,.nav-sidebar__outline-item__link *,
+.lesson-nav__link-text,.lesson-header__count,.nav-sidebar-header__progress-text,
+.btn-skip-to-lesson__wrap,.lesson-progress__tooltip__inner{
+  font-family:"SFD Gilmer",sans-serif!important}
+.overview-list-item__title,.nav-sidebar__outline-item__link,.nav-sidebar__outline-item__link *{font-weight:500!important}
+
+/* 4. Default letter spacing on buttons */
+.cover__header-content-action-link,.cover__header-content-action-link-text,
+.continue-btn,.continue-btn *,.blocks-button__button,.btn-skip-to-lesson__wrap{
+  font-family:"SFD Gilmer",sans-serif!important;font-weight:700!important;letter-spacing:normal!important}
+
+/* 8. CTA buttons: gradient like clubs.stemfromdance.org, Register a Club first and largest */
+.blocks-button__button{
+  background:linear-gradient(90deg,#DA328A 0%,#FF5700 100%)!important;color:#FFFFFF!important;
+  border:0!important;border-radius:999px!important;text-transform:none!important;font-size:1.5rem!important;
+  height:auto!important;min-height:4.4rem!important;line-height:1.2!important;display:inline-flex!important;align-items:center;justify-content:center}
+.blocks-button__button[href*="jotform"]{font-size:1.9rem!important;min-height:5.6rem!important;padding:1.2rem 2.4rem!important;
+  box-shadow:0 10px 28px rgba(218,50,138,.45)!important}
+.blocks-button__button:hover{filter:brightness(1.08)}
+
+/* Body copy in Gilmer Medium; Bold only where the text is marked bold */
+.blocks-button__description,.blocks-button__description p{font-weight:500!important}
+.blocks-button__description strong,.blocks-button__description b{font-weight:700!important}

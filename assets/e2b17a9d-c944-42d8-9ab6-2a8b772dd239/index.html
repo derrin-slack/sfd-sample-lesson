@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register a Club</title>
+<style>
+@font-face{font-family:"SFD PG";src:url("fonts/PowerGroteskBold.woff") format("woff");font-weight:700}
+@font-face{font-family:"SFD Gilmer";src:url("fonts/GilmerMedium.woff") format("woff");font-weight:500}
+@font-face{font-family:"SFD Gilmer";src:url("fonts/GilmerBold.woff") format("woff");font-weight:700}
+*{box-sizing:border-box}
+html,body{margin:0;background:#000;color:#FCF6F5;font-family:"SFD Gilmer",Arial,sans-serif;font-weight:500}
+.wrap{max-width:860px;margin:0 auto;padding:36px 24px 44px}
+.hero{position:relative;overflow:hidden;border-radius:20px;padding:34px 36px;background:#16121A;border:1px solid #2E2533;display:flex;align-items:center;gap:28px}
+.hero:before{content:"";position:absolute;left:-70px;bottom:-110px;width:200px;height:200px;border-radius:50%;background:linear-gradient(135deg,#DA328A,#FF5700);opacity:.35}.hero:after{content:"";position:absolute;right:22px;top:18px;width:14px;height:14px;background:#EBB1F4}
+.hero-text{position:relative;flex:1}
+.eyebrow{margin:0;font-weight:700;font-size:13px;letter-spacing:.2em;color:#70E2F7}
+h2{margin:0;font-family:"SFD PG",Arial,sans-serif;font-weight:700;font-size:34px;line-height:1.05;color:#DA328A}
+.hero p.body{margin:10px 0 0;font-size:17px;line-height:1.45;color:#E9E4EC}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-family:"SFD Gilmer",Arial,sans-serif;font-weight:700;border-radius:999px;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn:focus-visible{outline:3px solid #70E2F7;outline-offset:3px}
+.btn-primary{position:relative;flex:none;padding:18px 34px;font-size:20px;color:#fff;background:linear-gradient(90deg,#DA328A,#FF5700);box-shadow:0 12px 30px rgba(218,50,138,.45)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.card{border-radius:16px;padding:22px 24px;background:#0F0C11;border:1px solid #2E2533;display:flex;flex-direction:column}
+.card h3{margin:0;font-family:"SFD PG",Arial,sans-serif;font-weight:700;font-size:21px;color:#DA328A}
+.card p{margin:8px 0 16px;font-size:15.5px;line-height:1.45;color:#E9E4EC;flex:1}
+.card a.inline{color:#FCF6F5;font-weight:700}
+.btn-secondary{align-self:flex-start;padding:12px 22px;font-size:15.5px;color:#fff;background:linear-gradient(90deg,#DA328A,#FF5700)}
+@media (max-width:640px){.hero{flex-direction:column;align-items:flex-start;padding:28px 24px}.row{grid-template-columns:1fr}h2{font-size:28px}.btn-primary{width:100%}}
+</style></head><body>
+<div class="wrap">
+  <section class="hero" aria-labelledby="start">
+    <div class="hero-text">
+      <h2 id="start">Ready to start?</h2>
+      <p class="body">Tell us about your school or community, and we'll help you launch your Club.</p>
+    </div>
+    <a class="btn btn-primary" href="https://stemfromdance.jotform.com/262585073545059" target="_blank" rel="noopener">Register a Club</a>
+  </section>
+  <div class="row">
+    <section class="card" aria-labelledby="q">
+      <h3 id="q">Questions?</h3>
+      <p>Email <a class="inline" href="mailto:partnerships@stemfromdance.org">partnerships@stemfromdance.org</a>. Thanks for trying the Sound Lab!</p>
+      <a class="btn btn-secondary" href="mailto:partnerships@stemfromdance.org">Email us</a>
+    </section>
+    <section class="card" aria-labelledby="more">
+      <h3 id="more">Want to learn more?</h3>
+      <p>Head back to STEM From Dance to explore Clubs.</p>
+      <a class="btn btn-secondary" href="https://stemfromdance.org/clubs/" target="_blank" rel="noopener">Back to STEM From Dance</a>
+    </section>
+  </div>
+</div>
+</body></html>
